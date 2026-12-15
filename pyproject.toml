@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "birdcolors"
+version = "0.1.0"
+description = "Colour palettes from the plumage of the world's birds, for matplotlib, plotly and any Python plotting library. A Python port of the R packages birdcolors and feathers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Stuart Mills" }]
+keywords = ["color", "colour", "palette", "colormap", "birds", "matplotlib", "plotly", "seaborn", "data visualization"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Matplotlib",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Typing :: Typed",
+]
+# No runtime dependencies: palettes, interpolation and conversions are pure Python.
+dependencies = []
+
+[project.optional-dependencies]
+matplotlib = ["matplotlib>=3.6"]
+plotly = ["plotly>=5"]
+all = ["matplotlib>=3.6", "plotly>=5"]
+
+[project.urls]
+"birdcolors (R)" = "https://github.com/bentonelli/birdcolors"
+"feathers (R)" = "https://github.com/shandiya/feathers"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    # Proven to load under Windows Application Control on 2026-12-15 (see CLAUDE.md).
+    "matplotlib==3.11.2",
+    "plotly==7.2.0",
+]
+# Only for scripts/make_readme_figures.py: `uv run --group docs python scripts/make_readme_figures.py`.
+# Proven to load under Windows Application Control on 2026-12-15 (see CLAUDE.md).
+docs = [
+    "matplotlib==3.11.2",
+    "plotly==7.2.0",
+    "seaborn==0.13.2",
+    "pandas==3.1.2",
+    "kaleido==1.5.2",   # plotly image export; drives an installed Chrome or Edge
+]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/birdcolors", "tests", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--import-mode=importlib"]

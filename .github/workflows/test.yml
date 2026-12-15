@@ -1,0 +1,32 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.11", "3.12", "3.13", "3.14"]
+        include:
+          - os: windows-latest
+            python: "3.12"
+          - os: macos-latest
+            python: "3.12"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests with matplotlib and plotly
+        run: uv run --locked python -m pytest
+      - name: Core works with no optional dependencies
+        run: |
+          uv build
+          uv run --isolated --no-project --with dist/*.whl python -c "import birdcolors as bc; assert len(bc.palettes()) == 66; print(bc.palette('bluethroat', expand=7))"
+        shell: bash
