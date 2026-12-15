@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.svg" width="100%" alt="birdcolors: colour palettes from the plumage of the world's birds, for matplotlib, plotly, seaborn and any Python plotting library. Shown as a fan of five feathers in the Lilac-breasted Roller's colours: turquoise, salmon, lilac, deep blue and tan.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/banner.svg" width="100%" alt="birdcolors: colour palettes from the plumage of the world's birds, for matplotlib, plotly, seaborn and any Python plotting library. Shown as a fan of five feathers in the Lilac-breasted Roller's colours: turquoise, salmon, lilac, deep blue and tan.">
 </p>
 
 <p align="center">
@@ -16,16 +16,16 @@ The charts below are matplotlib's defaults with one change: the colour cycle, se
 <details open>
 <summary><b>Light theme</b></summary>
 <p align="center">
-  <img src="docs/images/header_lilac_breasted_roller_light.png" width="100%" alt="A 2 by 2 grid on matplotlib's default white style: a line chart, a grouped bar chart and a scatter plot in the Lilac-breasted Roller palette, each with five series coloured turquoise, salmon, lilac, deep blue and tan, and a photo of a Lilac-breasted Roller perched on a bare branch showing those colours.">
-  <img src="docs/images/header_eastern_rosella_light.png" width="100%" alt="The same 2 by 2 grid in the Eastern Rosella palette, with five series coloured red, yellow, light green, green and dark green, and a photo of a male Eastern Rosella on grass with its red head, white cheeks, yellow underparts and green and blue wings.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/header_lilac_breasted_roller_light.png" width="100%" alt="A 2 by 2 grid on matplotlib's default white style: a line chart, a grouped bar chart and a scatter plot in the Lilac-breasted Roller palette, each with five series coloured turquoise, salmon, lilac, deep blue and tan, and a photo of a Lilac-breasted Roller perched on a bare branch showing those colours.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/header_eastern_rosella_light.png" width="100%" alt="The same 2 by 2 grid in the Eastern Rosella palette, with five series coloured red, yellow, light green, green and dark green, and a photo of a male Eastern Rosella on grass with its red head, white cheeks, yellow underparts and green and blue wings.">
 </p>
 </details>
 
 <details>
 <summary><b>Dark theme</b></summary>
 <p align="center">
-  <img src="docs/images/header_lilac_breasted_roller_dark.png" width="100%" alt="The same Lilac-breasted Roller grid of three charts and a photo, on matplotlib's dark_background style.">
-  <img src="docs/images/header_eastern_rosella_dark.png" width="100%" alt="The same Eastern Rosella grid of three charts and a photo, on matplotlib's dark_background style.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/header_lilac_breasted_roller_dark.png" width="100%" alt="The same Lilac-breasted Roller grid of three charts and a photo, on matplotlib's dark_background style.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/header_eastern_rosella_dark.png" width="100%" alt="The same Eastern Rosella grid of three charts and a photo, on matplotlib's dark_background style.">
 </p>
 </details>
 
@@ -73,7 +73,7 @@ pal.rgb255           # [(189, 161, 77), ...]
 
 In Jupyter, a palette displays as colour swatches.
 
-The full code for every figure in this README is in [scripts/make_readme_figures.py](scripts/make_readme_figures.py).
+The full code for every figure in this README is in [scripts/make_readme_figures.py](https://github.com/sgmil3/birdcolors-python/blob/main/scripts/make_readme_figures.py).
 
 ## Finding a palette
 
@@ -121,7 +121,7 @@ birdcolors.mpl.show("recommended")
 The examples in this section and the next two all use the Bluethroat, a diverging palette from deep blue through a pale neutral to rusty brown.
 
 <p align="center">
-  <img src="docs/images/330px-Bluethroat_in_Baruipur_February_2024_by_Tisha_Mukherjee_02.jpg" width="330" alt="A Bluethroat perched on a thin stem among dry grass, showing its bright blue throat bordered by a rusty orange band, over a pale belly and brown back.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/330px-Bluethroat_in_Baruipur_February_2024_by_Tisha_Mukherjee_02.jpg" width="330" alt="A Bluethroat perched on a thin stem among dry grass, showing its bright blue throat bordered by a rusty orange band, over a pale belly and brown back.">
   <br><b>Bluethroat</b> · <code>bc.palette("bluethroat")</code>
   <br><sub>Photo: <a href="https://commons.wikimedia.org/wiki/File:Bluethroat_in_Baruipur_February_2024_by_Tisha_Mukherjee_02.jpg">Tisha Mukherjee</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</sub>
 </p>
@@ -139,14 +139,14 @@ For a diverging palette centred on a value other than the middle of the range, p
 <details open>
 <summary><b>Light theme</b></summary>
 <p align="center">
-  <img src="docs/images/bluethroat_matplotlib_light.png" width="100%" alt="Two matplotlib plots in the Bluethroat colormap on matplotlib's default white style. Left: a correlation matrix, deep blue for minus one through a pale neutral at zero to dark brown for plus one. Right: a filled density contour plot of wing length against mass with two peaks, shading from blue at low density to brown at the peaks.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/bluethroat_matplotlib_light.png" width="100%" alt="Two matplotlib plots in the Bluethroat colormap on matplotlib's default white style. Left: a correlation matrix, deep blue for minus one through a pale neutral at zero to dark brown for plus one. Right: a filled density contour plot of wing length against mass with two peaks, shading from blue at low density to brown at the peaks.">
 </p>
 </details>
 
 <details>
 <summary><b>Dark theme</b></summary>
 <p align="center">
-  <img src="docs/images/bluethroat_matplotlib_dark.png" width="100%" alt="The same two matplotlib plots in the Bluethroat colormap on matplotlib's dark_background style.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/bluethroat_matplotlib_dark.png" width="100%" alt="The same two matplotlib plots in the Bluethroat colormap on matplotlib's dark_background style.">
 </p>
 </details>
 
@@ -175,14 +175,14 @@ The example uses seaborn's default theme (`sns.set_theme()`). seaborn has no dar
 <details open>
 <summary><b>Light theme</b></summary>
 <p align="center">
-  <img src="docs/images/bluethroat_seaborn_light.png" width="100%" alt="The same correlation matrix and density plot drawn by seaborn in the Bluethroat colormap, on seaborn's default grey-grid theme. The density is a filled kernel density estimate with two peaks.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/bluethroat_seaborn_light.png" width="100%" alt="The same correlation matrix and density plot drawn by seaborn in the Bluethroat colormap, on seaborn's default grey-grid theme. The density is a filled kernel density estimate with two peaks.">
 </p>
 </details>
 
 <details>
 <summary><b>Dark theme</b></summary>
 <p align="center">
-  <img src="docs/images/bluethroat_seaborn_dark.png" width="100%" alt="The same seaborn correlation matrix and density plot in the Bluethroat colormap, on matplotlib's dark_background style.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/bluethroat_seaborn_dark.png" width="100%" alt="The same seaborn correlation matrix and density plot in the Bluethroat colormap, on matplotlib's dark_background style.">
 </p>
 </details>
 
@@ -214,14 +214,14 @@ The example uses plotly's default `plotly` template, and `plotly_dark` for the d
 <details open>
 <summary><b>Light theme</b></summary>
 <p align="center">
-  <img src="docs/images/bluethroat_plotly_light.png" width="100%" alt="The same correlation matrix and density plot drawn by plotly in the Bluethroat colorscale, with plotly's default template. The density is a filled two-dimensional histogram contour with two peaks.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/bluethroat_plotly_light.png" width="100%" alt="The same correlation matrix and density plot drawn by plotly in the Bluethroat colorscale, with plotly's default template. The density is a filled two-dimensional histogram contour with two peaks.">
 </p>
 </details>
 
 <details>
 <summary><b>Dark theme</b></summary>
 <p align="center">
-  <img src="docs/images/bluethroat_plotly_dark.png" width="100%" alt="The same plotly correlation matrix and density plot in the Bluethroat colorscale, with plotly's plotly_dark template.">
+  <img src="https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/bluethroat_plotly_dark.png" width="100%" alt="The same plotly correlation matrix and density plot in the Bluethroat colorscale, with plotly's plotly_dark template.">
 </p>
 </details>
 
@@ -353,7 +353,7 @@ The palettes are the work of the authors of the R packages. Please cite them if 
 - **birdcolors**: Tonelli, B.A., Youngflesh, C. (2026) birdcolors: Create Palettes from the Colors of the World's Birds. R package version 1.0.1. Contributors: Chris Sayers, Ellie Magaldi. <https://github.com/bentonelli/birdcolors>
 - **feathers**: Balasubramaniam, S. (2021) feathers: Colour Palettes Based On Australian Bird Plumage. <https://github.com/shandiya/feathers>. Where males and females of a species look different, feathers uses the female's colours, to highlight the often-overlooked beauty of female birds.
 
-Both R packages are MIT licensed, as is this package. See [LICENSE](LICENSE) for the full notices.
+Both R packages are MIT licensed, as is this package. See [LICENSE](https://github.com/sgmil3/birdcolors-python/blob/main/LICENSE) for the full notices.
 
 The bird photographs in this README are not covered by the MIT licence. They come from Wikimedia Commons, as 330-pixel-wide thumbnails of the originals, under their photographers' own licences:
 
@@ -371,4 +371,4 @@ uv build                     # build the sdist and wheel into dist/
 
 Without uv: `python -m venv .venv`, then `.venv\Scripts\python -m pip install -e . pytest matplotlib plotly` (on macOS or Linux, `.venv/bin/python`), then `.venv\Scripts\python -m pytest`.
 
-The palette colours in `src/birdcolors/_data.py` are generated from the R sources. Don't edit them by hand; see [docs/releasing.md](docs/releasing.md) for how to refresh them and how to publish a release.
+The palette colours in `src/birdcolors/_data.py` are generated from the R sources. Don't edit them by hand; see [docs/releasing.md](https://github.com/sgmil3/birdcolors-python/blob/main/docs/releasing.md) for how to refresh them and how to publish a release.
