@@ -35,6 +35,10 @@ plotly = ["plotly>=5"]
 all = ["matplotlib>=3.6", "plotly>=5"]
 
 [project.urls]
+Homepage = "https://github.com/sgmil3/birdcolors-python"
+Repository = "https://github.com/sgmil3/birdcolors-python"
+Issues = "https://github.com/sgmil3/birdcolors-python/issues"
+Changelog = "https://github.com/sgmil3/birdcolors-python/blob/main/CHANGELOG.md"
 "birdcolors (R)" = "https://github.com/bentonelli/birdcolors"
 "feathers (R)" = "https://github.com/shandiya/feathers"
 
