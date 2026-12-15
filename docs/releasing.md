@@ -1,23 +1,23 @@
 # Releasing birdcolors
 
-How to publish a version to PyPI, and how to refresh the palettes from the R packages. Last checked 2026-12-15.
+How to publish a version to PyPI, and how to refresh the palettes from the R packages. Last checked 2026-12-16.
 
 Releases go out from GitHub Actions through PyPI **trusted publishing**: PyPI trusts this repo's [publish workflow](../.github/workflows/publish.yml), so no API token is ever created or stored.
 
 ## One-time setup
 
-1. Put the repo on GitHub.
+1. Put the repo on GitHub. Done 2026-12-15: [sgmil3/birdcolors-python](https://github.com/sgmil3/birdcolors-python).
 2. Create accounts on [PyPI](https://pypi.org/account/register/) and [TestPyPI](https://test.pypi.org/account/register/), and turn on two-factor authentication (PyPI requires it).
 3. On PyPI, open **Your account → Publishing → Add a new pending publisher**, and enter:
    - PyPI project name: `birdcolors`
-   - Owner and repository: your GitHub owner and repo name
+   - Owner and repository: `sgmil3` and `birdcolors-python`
    - Workflow name: `publish.yml`
    - Environment name: `pypi`
 
    A pending publisher reserves the name until the first upload creates the project.
 4. On GitHub, open **Settings → Environments → New environment**, name it `pypi`, and optionally add yourself as a required reviewer so every release waits for a click.
-5. Add the repo's URL to `[project.urls]` in `pyproject.toml` (for example `Source` and `Issues`), so PyPI links back to it.
-6. Point the README's images at GitHub. PyPI shows the README but not the repo's files, so relative paths like `docs/images/banner.svg` show as broken images there. Change each `src="docs/images/..."` to `src="https://raw.githubusercontent.com/<owner>/<repo>/main/docs/images/..."`. They still work on GitHub.
+5. Add the repo's URL to `[project.urls]` in `pyproject.toml`, so PyPI links back to it. Done 2026-12-15.
+6. Point the README's images and links at GitHub. Done 2026-12-16. PyPI shows the README but not the repo's files, so a relative path like `docs/images/banner.svg` shows as a broken image there. The README uses full URLs instead: `https://raw.githubusercontent.com/sgmil3/birdcolors-python/main/docs/images/...` for images and `https://github.com/sgmil3/birdcolors-python/blob/main/...` for links to files. Use the same form for any image or link you add.
 
 ## Updating the README figures
 
@@ -26,6 +26,8 @@ The banner and example plots in `docs/images/` are drawn by [scripts/make_readme
 ```bash
 uv run --group docs python scripts/make_readme_figures.py
 ```
+
+Because the README loads its images from `main` on GitHub, a redrawn or new image shows in the README only once it is merged to `main`; until then, check the image file itself. GitHub caches these images for a few minutes after a push.
 
 The `docs` dependency group adds seaborn, pandas and kaleido (plotly's image export). kaleido drives an installed Chrome or Edge; on Windows the script points it at Edge unless `BROWSER_PATH` is set.
 
